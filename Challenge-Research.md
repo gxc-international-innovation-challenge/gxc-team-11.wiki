@@ -1,3 +1,7 @@
-Challenge Stakeholders:
+**Challenge Stakeholders: **
+* City of Munich - Department of Labor & Economic Development 
+> Dr. Ursula Triebswetter, Deputy Head of Business Development 
+* Companies based in Munich 
+> example: BMW, AirBus, PUMA 
 
-Research observations: Test
+**Research observations:** 
