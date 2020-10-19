@@ -19,5 +19,9 @@
 > > * "Only 8 out of the 30 companies have set themselves CO2-reduction targets that would keep warming below 2 degrees Celsius if all other companies reduced emissions in the same way."
 > > * "For energy company RWE, warming would even reach 9.5 degrees, even though its current targets stipulate reaching climate-neutral power production by 2040."
 > > * "The decarbonization of Germany's industry is key to reaching the country's climate targets and in many cases will require a quick introduction and scaling up of modern low-carbon technologies."
+> * https://www.ft.com/content/f68d336e-892e-11e9-97ea-05ac2431f453
+> > * 2019 Financial Times article
+> > * Munich Re chief executive Joachim Wenning calls for EU governments (specifically Germany) to increase costs/tax on carbon emissions 
+
 
 
