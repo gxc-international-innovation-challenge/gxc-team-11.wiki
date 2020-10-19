@@ -4,4 +4,4 @@
 * Companies based in Munich 
 > example: BMW, AirBus, PUMA 
 
-**Research observations:** 
+**Research observations:**
