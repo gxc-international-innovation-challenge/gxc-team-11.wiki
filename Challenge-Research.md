@@ -12,4 +12,4 @@
 > * https://use.metropolis.org/case-studies/integrated-action-program-for-climate-protection-in-munich#:~:text=Munich%20aims%20to%20make%2050,use%20of%20the%20resulting%20synergies.
 > * Integrated Action Program For Climate in Munich (IHKM)
 > > * By 2030, Munich aims to reduce CO2 emissions by 50% with new measures introduced by city government
-> > > * Plan focuses on urban development and raising citizen awareness for climate protection 
+> > * Plan focuses on urban development and raising citizen awareness for climate protection 
