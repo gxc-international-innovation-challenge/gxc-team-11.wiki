@@ -6,6 +6,7 @@
 > example: BMW, AirBus, PUMA 
 > * https://en.wikipedia.org/wiki/Category:Companies_based_in_Munich
 > * https://www.muenchen.de/rathaus/wirtschaft_en/munich-business-location.html
+> > * Should we be targeting the social responsibility/environmental departments/positions of these companies or the higher-up leaders?
 
 **Research observations:**
 * Climate Action in Munich
