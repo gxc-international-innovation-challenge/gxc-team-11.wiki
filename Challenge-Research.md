@@ -15,6 +15,8 @@
 > > * By 2030, Munich aims to reduce CO2 emissions by 50% with new measures introduced by city government
 > > * Plan focuses on urban development and raising citizen awareness for climate protection 
 > > * Why are we focusing on motivating companies to take action to protect the climate/reduce CO2 emissions? 
+> * Climate Pact Munich:
+> https://www.muenchen.de/rathaus/wirtschaft/nachhaltig-oeko/klimapakt-muenchner-wirtschaft.html
 * Issues with emissions of German companies
 > * https://www.cleanenergywire.org/news/climate-targets-germanys-biggest-companies-incompatible-paris-agreement-goals-report
 > > * "Only 8 out of the 30 companies have set themselves CO2-reduction targets that would keep warming below 2 degrees Celsius if all other companies reduced emissions in the same way."
