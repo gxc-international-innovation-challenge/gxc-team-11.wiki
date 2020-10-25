@@ -27,6 +27,14 @@
 > * https://www.ft.com/content/f68d336e-892e-11e9-97ea-05ac2431f453
 > > * 2019 Financial Times article
 > > * Munich Re chief executive Joachim Wenning calls for EU governments (specifically Germany) to increase costs/tax on carbon emissions 
-
-
-
+* General Innovations for Climate Protection
+> * https://youmatter.world/en/actions-companies-climate-change-environment-sustainability/
+> > * 10 Actions companies can adopt to fight climate change
+> * https://gesi.org/research/gesi-digital-with-purpose-summary
+> > * Digital with Purpose: Delivering a SMARTer2030 (Report)
+> > * identiefies and quantifies how technologies can help governments and businesses accelerate their efforts to achieve SGDs (Sustainable Development Goals)
+> > * Digital Technologies: Digital Access, Cloud, Cognitive, Blockchain, Fast Internet, IoT, Digital Reality
+> > * "Impact Functions": Connect&Communicate, Monitor&Track, Analyse, Optimize&Predict, Augment&Autonomate
+> * https://www.epa.gov/ghgemissions/sources-greenhouse-gas-emissions#commercial-and-residential
+> > * Sources of Greenhouse Gas Emissions
+> > * Electricity, Transportation, **Industry**, **Commercial**/Residential, Agriculture, Land Use/Forestry
