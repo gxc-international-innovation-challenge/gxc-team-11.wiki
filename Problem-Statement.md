@@ -6,4 +6,4 @@ Problem Statement Questions:
 
 Our Problem Statement: 
 > Municipalities, like Munich, are struggling to motivate companies to commit to reducing CO2 emissions through programs like EcoProfit during the COVID-19 crisis.
-> Over the next two months, our team can utilize our interdisciplinary skills to develop a digital platform that can work with programs like EcoProfit in order to motivate companies to commit to CO2 emission reduction.
+> Over the next two months, our team will utilize our interdisciplinary skills to develop a digital platform that can work with programs like EcoProfit in order to motivate companies to commit to CO2 emission reduction.
