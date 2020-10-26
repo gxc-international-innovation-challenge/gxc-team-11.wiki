@@ -45,11 +45,11 @@
 > > * Electricity, Transportation, **Industry**, **Commercial**/Residential, Agriculture, Land Use/Forestry
 * EcoProfit (ÖkoProfit) - In-Depth Look
 > * https://www.muenchen.de/rathaus/home_en/Department-of-Labor-and-Economic-Development/economic-development/Sustainable-business-development/ecoprofit_sustainable-resource-management.html
-> > **Triebswetter noted that several companies have left EcoProfit program over the past few months. We plan to investigate why these companies left the program. **
-> > **ECOPROFIT (ECOlogical PROject For Integrated Environmental Technology)**
+> > * **Triebswetter noted that several companies have left EcoProfit program over the past few months. We plan to investigate why these companies left the program. **
+> > * ECOlogical PROject For Integrated Environmental Technology
 > > * "ECOPROFIT is a programme for sustainable economic development originally designed by the Environmental Department of the City of Graz, Austria in 1991. It is especially **suited for greening small and medium enterprises** and has found widespread European and international diffusion."
 > > * "ECOPROFIT **supports the development of activities focused on corporate energy and resource management to ease the burden on the environment and cut costs**. It is operated as **public-private partnership: First, local authorities join the ECOPROFIT initiative. In a second step, local firms sign a co-operation contract with an external consultant**. "
 > > * "**Further development of the project is of key importance.** As a reaction to the wishes of project participants, special programmes were developed for tourism, for small businesses with less than 10 employees, and **to promote energy efficiency**."
-> > Munich ÖKOPROFIT companies: https://www.muenchen.de/rathaus/Stadtverwaltung/Referat-fuer-Arbeit-und-Wirtschaft/Wirtschaftsfoerderung/Grundlagen/oekoprofit-landingpage/oekoprofit-teilnehmerfirmen.html
-> > EcoProfit 20 year summary of results: http://www.wirtschaft-muenchen.de/publikationen/pdfs/20_jahre_oekoprofit_flyer_en.pdf
+> > * Munich ÖKOPROFIT companies: https://www.muenchen.de/rathaus/Stadtverwaltung/Referat-fuer-Arbeit-und-Wirtschaft/Wirtschaftsfoerderung/Grundlagen/oekoprofit-landingpage/oekoprofit-teilnehmerfirmen.html
+> > * EcoProfit 20 year summary of results: http://www.wirtschaft-muenchen.de/publikationen/pdfs/20_jahre_oekoprofit_flyer_en.pdf
 
