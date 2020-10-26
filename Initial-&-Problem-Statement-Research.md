@@ -1,4 +1,5 @@
 **INITIAL RESEARCH**
+***
 **Challenge Stakeholders:**
 * City of Munich - Department of Labor & Economic Development
 > https://www.muenchen.de/rathaus/home_en/Department-of-Labor-and-Economic-Development.html
