@@ -1,1 +1,0 @@
-Which companies left Eco
