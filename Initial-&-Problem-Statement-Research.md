@@ -29,6 +29,7 @@
 > * https://www.ft.com/content/f68d336e-892e-11e9-97ea-05ac2431f453
 > > * 2019 Financial Times article
 > > * Munich Re chief executive Joachim Wenning calls for EU governments (specifically Germany) to increase costs/tax on carbon emissions
+
 **PROBLEM STATEMENT SUPPLEMENTARY RESEARCH**
 ***
 * General Innovations for Climate Protection
