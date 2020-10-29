@@ -1,2 +1,1 @@
-Draft Storyboard (Oct. 29)
-![](file:///Users/amandakayesmith/Downloads/Team%2011%20Storyboard%20.pdf)
+[Draft Storyboard ](https://www.canva.com/design/DAEL5ycDZl0/D9tpot5bkyzeRdafHA-7_Q/view?utm_content=DAEL5ycDZl0&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
