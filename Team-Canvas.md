@@ -1,1 +1,1 @@
-![Team Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/TeamCanvas.PNG)
+![Team Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/TeamCanvas_New.PNG)
