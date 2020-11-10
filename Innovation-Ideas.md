@@ -1,1 +1,1 @@
-data visualization methods, help companies target where they could be more efficient in CO2 reduction strategies, and create a public facing element.
+![Ideation](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/Ideation.PNG)
