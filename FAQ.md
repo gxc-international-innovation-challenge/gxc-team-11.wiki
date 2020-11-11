@@ -1,1 +1,0 @@
-{google doc}[FAQ's](https://docs.google.com/document/d/1lFRd858p5MTAHABA0DlLrtUKB7eOVnr_Z-lcMpmC6no/edit?usp=sharing)
