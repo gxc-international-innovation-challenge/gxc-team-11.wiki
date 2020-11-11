@@ -1,1 +1,1 @@
-{google_docs}https://docs.google.com/document/d/1yNCpodI2ipLLwVdXgtTi12rVhuH05cdgwz_Jy9c0ghk{/google_docs}
+{google_docs}https://docs.google.com/document/d/1yNCpodI2ipLLwVdXgtTi12rVhuH05cdgwz_Jy9c0ghk/export?format=pdf{/google_docs}
