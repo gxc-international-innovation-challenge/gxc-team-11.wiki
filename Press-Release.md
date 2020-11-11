@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1yNCpodI2ipLLwVdXgtTi12rVhuH05cdgwz_Jy9c0ghk/export?format=pdf{/google_docs}
+[Press Release](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/PressRelease.pdf)
