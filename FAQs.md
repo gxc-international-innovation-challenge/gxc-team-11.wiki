@@ -1,1 +1,1 @@
-{google doc}[Link to FAQs doc](https://docs.google.com/document/d/1lFRd858p5MTAHABA0DlLrtUKB7eOVnr_Z-lcMpmC6no/edit?usp=sharing)
+[FAQs](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/FAQ's.pdf)
