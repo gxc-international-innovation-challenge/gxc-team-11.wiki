@@ -1,1 +1,1 @@
-{miro} [Link to Empathy Map on Team Canvas Board](https://miro.com/welcomeonboard/swaFtoHpmi3QeSh5NdocGoCOzP1iNLdOoVdSfeKoy7MLP0hoygWvYhC7VEIREyzc)
+![Empathy Map](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/EmpathyMap.PNG)
