@@ -1,1 +1,8 @@
-Revised Prototype: 
+Revised Prototype: [M-Visual](https://m-visual.glideapp.io/)
+
+Updates implemented based on feedback:
+* Drop-down options for questions like the business sector 
+* Collaboration feature introduced 
+
+Next Steps:
+* Develop calculator function to allow data to influence emission estimates and accurate emission comparisons 
