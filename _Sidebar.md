@@ -14,4 +14,6 @@
 ### **Prototyping**
 * [Sprint 1](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Sprint-1)
 
+* [Sprint 2](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Sprint-2)
+
 ### **Business Development**
