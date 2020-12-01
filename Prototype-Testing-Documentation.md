@@ -66,3 +66,13 @@ User description can be general description of a person (first name, age, genera
 * Key Feedback:
 > * Chat with companies that are in the same sector -> create sector categories for communication between businesses
 > * add specific sectors to choose from
+
+***
+
+**Test 9**
+
+* User: Alan, early-50s, an employee at a surgical robotics console terminal manufacturing company, American
+* Key Feeback:
+> * Likes the purpose of the app use and what it will accomplish in the future
+> * The progression of the questions was user friendly
+> * It needs more variables into calculate the carbon footprint
