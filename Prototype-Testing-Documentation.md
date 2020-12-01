@@ -33,3 +33,19 @@ User description can be general description of a person (first name, age, genera
 > * On Basic information, it doesn’t have sector category that I belong to
 > * Misspelling and grammar
 
+***
+
+**Test 5**
+* User: Matt, late-50s, software developer, American
+* Key Feedback:
+> * Nice user interface: Nice to look at, easy to use
+> * Questions can be confusing. Need to be more clear and more brief (change kilometers to km)
+
+***
+
+**Test 6**
+* User: Sebastian, 20, student, American
+* Key Feedback:
+> * Purpose behind the app aligns with his values, like waste reduction
+> * Question ask for relevant information
+> * Believes that if he was a business owner, it'd be useful to find ways to reduce waste in the business
