@@ -5,7 +5,7 @@
 * [Our Team Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Team-Canvas)
 
 ### **About M-Visual**
-* Our Pitch
+* [Our Pitch ](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Pitch)
 
 * [Press Release](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Press-Release)
 
