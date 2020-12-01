@@ -1,4 +1,4 @@
-## M-Visual
+## Team 11: M-Visual
 ### **Introduction**
 * [About Us](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki)
 
