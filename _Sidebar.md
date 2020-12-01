@@ -12,3 +12,5 @@
 ### **Ideation**
 
 ### **Prototyping**
+
+### **Business Side of Things**
