@@ -9,6 +9,8 @@
 
 * [Empathizing with Users](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Empathy-Map)
 
+* [Problem Statement](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Problem-Statement)
+
 ### **Ideation**
 * [User Experience Storyboard ](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Storyboard)
 
