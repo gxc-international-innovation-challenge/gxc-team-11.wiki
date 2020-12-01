@@ -49,3 +49,20 @@ User description can be general description of a person (first name, age, genera
 > * Purpose behind the app aligns with his values, like waste reduction
 > * Question ask for relevant information
 > * Believes that if he was a business owner, it'd be useful to find ways to reduce waste in the business
+
+***
+
+**Test 7**
+* User: Peter, late-50s, Business Owner of Software Company, German
+* Key Feedback:
+> * Build-In Informations about measure or track specific data for the questions like the waste production
+> * Quick overview of all sectors where the company has his CO2 emissions
+> * More questions to calculate the carbon footprint
+
+***
+
+**Test 8**
+* User: Maik, 24, student, German
+* Key Feedback:
+> * Chat with companies that are in the same sector -> create sector categories for communication between businesses
+> * add specific sectors to choose from
