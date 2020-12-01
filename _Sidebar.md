@@ -4,6 +4,13 @@
 
 * [Team Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Team-Canvas)
 
+### **About M-Visual**
+* Our Pitch
+
+* [Press Release](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Press-Release)
+
+* [FAQs](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/FAQs)
+
 ### **Understanding The Problem**
 * [Background Research](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Research)
 
@@ -12,11 +19,16 @@
 * [Problem Statement](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Problem-Statement)
 
 ### **Ideation**
+* [Innovation Ideas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Innovation-Ideas)
+
 * [User Experience Storyboard ](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Storyboard)
 
 ### **Prototyping**
 * [Sprint 1](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Sprint-1)
 
+* [Prototype Testing ](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Prototype-Testing)
+
 * [Sprint 2](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Sprint-2)
 
-### **Business Development**
+### **Business Details**
+* [Business Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Business-Canvas)
