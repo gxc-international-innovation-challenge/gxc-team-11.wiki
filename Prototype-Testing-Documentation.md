@@ -18,8 +18,8 @@ User description can be general description of a person (first name, age, genera
 ***
 
 **Test 3**
-*User: Alan, early-50s, an employee at a Surgical tools and Robotics private company, American
-*Key Feedback:
+* User: Alan, early-50s, an employee at a Surgical tools and Robotics private company, American
+* Key Feedback:
 > * Likes the purpose of the app use and what it will accomplish in the future
 > * The progression of the questions was user friendly
 > * It needs more variables into calculate the carbon footprint
@@ -27,8 +27,8 @@ User description can be general description of a person (first name, age, genera
 ***
 
 **Test 4**
-*User: Nichol, early-50s, a paralegal for a private practice real estate attorney, American
-*Key Feedback:
+* User: Nichol, early-50s, a paralegal for a private practice real estate attorney, American
+* Key Feedback:
 > * Easy to use and visually appealing
 > * On Basic information, it doesn’t have sector category that I belong to
 > * Misspelling and grammar
