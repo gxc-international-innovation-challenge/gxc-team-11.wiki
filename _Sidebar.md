@@ -5,7 +5,8 @@
 * [Team Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Team-Canvas)
 
 ### **Understanding The Problem**
-* [Research](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Research)
+* [Background Research](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Research)
 
+* [Empathizing with Users](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Empathy-Map)
 
 ### **Ideation**
