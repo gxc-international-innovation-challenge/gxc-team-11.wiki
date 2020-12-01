@@ -1,8 +1,8 @@
 ## M-Visual
 ### **Introduction**
-* [Home ](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki)
+* [About Us](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki)
 
-* [Team Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Team-Canvas)
+* [Our Team Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Team-Canvas)
 
 ### **About M-Visual**
 * Our Pitch
