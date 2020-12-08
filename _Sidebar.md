@@ -34,3 +34,4 @@
 * [Business Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Business-Canvas)
 
 ### **Final Deliverables**
+[Final Presentation](file:///Users/amandakayesmith/Downloads/_Presentation%20GXC.pdf)
