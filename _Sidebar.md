@@ -14,7 +14,7 @@
 ### **Understanding The Problem**
 * [Background Research](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Research)
 
-* [Empathizing with Users](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Empathy-Map)
+* [Empathy Map](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Empathy-Map)
 
 * [Problem Statement](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Problem-Statement)
 
