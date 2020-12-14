@@ -19,7 +19,7 @@
 
 * [Sprint 2](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Sprint-2)
 
-* Final Prototype 
+* [Final Prototype](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Final-Prototype) 
 
 ### **Business**
 * [Business Canvas](https://github.com/gxc-international-innovation-challenge/gxc-team-11/wiki/Business-Canvas)
