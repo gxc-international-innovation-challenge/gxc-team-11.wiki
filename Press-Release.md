@@ -1,2 +1,2 @@
 [Press Release](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/PressRelease.pdf)
-! [Updated Press Release](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/Revised%20Digital%20Transformation%20Press%20Release%20.pdf)
+![Updated Press Release](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/Revised%20Digital%20Transformation%20Press%20Release%20.pdf)
