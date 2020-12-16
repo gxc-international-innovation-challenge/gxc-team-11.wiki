@@ -4,7 +4,7 @@ Our final iteration includes our revised M-Visual app and a draft website. Durin
 ![1](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/first.PNG)
 ![2](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/second.PNG)
 ![3](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/third.PNG)
-[Draft Website](https://editor.wix.com/html/editor/web/renderer/external_preview/document/3279f44c-6f5a-408d-9f1a-be76c5bb1d66?metaSiteId=eddeea62-925b-4ab8-a519-ef303a72f310)
+[Draft Website](https://mvisualecoprofit.wixsite.com/mvisual)
 ![Web1](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/Image%2012-14-20%20at%2010.12%20AM.jpg)
 ![Web2](https://github.com/gxc-international-innovation-challenge/gxc-team-11/blob/main/Image%2012-14-20%20at%2010.16%20AM.jpg)
 
